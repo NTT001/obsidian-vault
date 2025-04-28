@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "fd936894de8568f2",
+    "type": "split",
+    "children": [
+      {
+        "id": "cf38458fa9aa2ccc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "601b19c4dba2bd96",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Module 1"
+            }
+          },
+          {
+            "id": "5ffbc6f6ecca029c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Module 1"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5e232ef41a590455",
+    "type": "split",
+    "children": [
+      {
+        "id": "c23ac0ebfc00ea67",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8f012d8b081cefaf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Trình duyệt tệp"
+            }
+          },
+          {
+            "id": "cab71b2b85e951e1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Tìm kiếm"
+            }
+          },
+          {
+            "id": "3ca64a7ff0f36d2f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Đánh dấu"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d5ef8a5dbdce2fc3",
+    "type": "split",
+    "children": [
+      {
+        "id": "b05d1bb525756317",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0959da3b6e14f08",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Liên kết đến của Module 1"
+            }
+          },
+          {
+            "id": "252043b6e56ce7d6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liên kết đi ra từ Module 1"
+            }
+          },
+          {
+            "id": "30442e639a0546d8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9d3faab29fd65216",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Đề cương của Module 1"
+            }
+          },
+          {
+            "id": "f979547fcd770e17",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Mở bộ chuyển đổi nhanh": false,
+      "graph:Mở xem biểu đồ": false,
+      "canvas:Tạo bảng mới": false,
+      "daily-notes:Mở ghi chú hôm nay": false,
+      "templates:Chèn mẫu": false,
+      "command-palette:Mở khay lệnh": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "601b19c4dba2bd96",
+  "lastOpenFiles": [
+    "Google Project Management/Foundations of Project Management/Module 1.md",
+    "Foundations of Project Management.md",
+    "Google Project Management/Foundations of Project Management",
+    "Chưa đặt tên",
+    "Google Project Management",
+    "NOTE/Chưa đặt tên",
+    "NOTE",
+    "Chưa đặt tên 1.md",
+    "remote-blog",
+    "Chào mừng.md"
+  ]
+}
