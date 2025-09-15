@@ -4,35 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "cf38458fa9aa2ccc",
+        "id": "3ba98e9a23dd2599",
         "type": "tabs",
         "children": [
           {
-            "id": "601b19c4dba2bd96",
+            "id": "480e3b726f05a3fc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Module 1"
-            }
-          },
-          {
-            "id": "5ffbc6f6ecca029c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "file": "2025-04-28.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Module 1"
+              "title": "2025-04-28"
             }
           }
         ]
@@ -108,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "file": "2025-04-28.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Liên kết đến của Module 1"
+              "title": "Liên kết đến của 2025-04-28"
             }
           },
           {
@@ -127,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "file": "2025-04-28.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Liên kết đi ra từ Module 1"
+              "title": "Liên kết đi ra từ 2025-04-28"
             }
           },
           {
@@ -156,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "file": "2025-04-28.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Đề cương của Module 1"
+              "title": "Đề cương của 2025-04-28"
             }
           },
           {
@@ -184,6 +170,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Mở bộ chuyển đổi nhanh": false,
       "graph:Mở xem biểu đồ": false,
       "canvas:Tạo bảng mới": false,
@@ -193,8 +180,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "601b19c4dba2bd96",
+  "active": "480e3b726f05a3fc",
   "lastOpenFiles": [
+    "Chưa đặt tên 3.base",
+    "2025-04-28.md",
+    "Chưa đặt tên 2.base",
+    "2025-09-09.md",
+    "Chưa đặt tên 1.base",
+    "Chưa đặt tên.base",
+    "Chưa đặt tên 1.canvas",
+    "Chưa đặt tên.canvas",
+    "Chưa đặt tên.md",
     "Google Project Management/Foundations of Project Management/Module 1.md",
     "Foundations of Project Management.md",
     "Google Project Management/Foundations of Project Management",

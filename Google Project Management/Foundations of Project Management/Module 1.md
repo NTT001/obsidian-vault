@@ -77,5 +77,4 @@
 > Dự án cần có quản lý tốt để thành công.  
 > Quản lý dự án là yếu tố **thiết yếu** trong mọi tổ chức.  
 > Kế tiếp: **Vai trò của Project Manager**
-
 ---
