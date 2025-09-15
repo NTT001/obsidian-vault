@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "ee7bd9119f4a500e",
+        "id": "75569b89ae67b952",
         "type": "tabs",
         "children": [
           {
-            "id": "55e911f1ec3acda8",
+            "id": "27726595fa86b1bf",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,17 +22,17 @@
             }
           },
           {
-            "id": "c42c8dfcc8c92309",
+            "id": "d8fc6a90bf26349b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tôi đang học next.js/Dự án thứ 2 với Next.js.md",
+                "file": "Cách lệnh trong Claude thường sử dụng.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Dự án thứ 2 với Next.js"
+              "title": "Cách lệnh trong Claude thường sử dụng"
             }
           }
         ],
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Tôi đang học next.js/Dự án thứ 2 với Next.js.md",
+                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Đề cương của Dự án thứ 2 với Next.js"
+              "title": "Đề cương của Module 1"
             }
           },
           {
@@ -195,8 +195,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c42c8dfcc8c92309",
+  "active": "8f012d8b081cefaf",
   "lastOpenFiles": [
+    "Chưa đặt tên.base",
+    "Cách lệnh trong Claude thường sử dụng.md",
     "Google Project Management/Foundations of Project Management/Module 1.md",
     "Tôi đang học next.js/Dự án thứ 2 với Next.js.md",
     "Tôi đang học next.js",
@@ -204,7 +206,6 @@
     "2025-04-28.md",
     "2025-09-09.md",
     "Chưa đặt tên.canvas",
-    "Chưa đặt tên.base",
     "Chưa đặt tên 3.base",
     "Chưa đặt tên 2.base",
     "Chưa đặt tên 1.base",
