@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cách lệnh trong Claude thường sử dụng.md",
+                "file": "To Do/2025-9-18.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "Cách lệnh trong Claude thường sử dụng"
+              "title": "2025-9-18"
             }
           }
         ],
@@ -157,13 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Google Project Management/Foundations of Project Management/Module 1.md",
+                "file": "To Do/2025-9-18.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Đề cương của Module 1"
+              "title": "Đề cương của 2025-9-18"
             }
           },
           {
@@ -195,12 +195,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8f012d8b081cefaf",
+  "active": "f979547fcd770e17",
   "lastOpenFiles": [
-    "Chưa đặt tên.base",
-    "Cách lệnh trong Claude thường sử dụng.md",
-    "Google Project Management/Foundations of Project Management/Module 1.md",
+    "Tôi đang học next.js/Seculity.md",
+    "To Do/2025-9-18.md",
+    "To Do",
     "Tôi đang học next.js/Dự án thứ 2 với Next.js.md",
+    "Cách lệnh trong Claude thường sử dụng.md",
+    "Chưa đặt tên.base",
+    "Google Project Management/Foundations of Project Management/Module 1.md",
     "Tôi đang học next.js",
     "test file.md",
     "2025-04-28.md",
@@ -216,7 +219,6 @@
     "NOTE/Chưa đặt tên",
     "NOTE",
     "Chưa đặt tên 1.md",
-    "remote-blog",
     "Chào mừng.md"
   ]
 }
